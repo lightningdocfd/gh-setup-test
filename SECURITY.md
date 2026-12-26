@@ -4,7 +4,7 @@
 
 Do not open a public issue, discussion or pull request.
 
-Open this repository's **Security** tab and choose **Report a vulnerability**. The report is visible only to you and the maintainer.
+Open this repository's **Security** tab and choose **Report a vulnerability**. The report is visible only to you and the maintainer. [How private reporting works](https://docs.github.com/en/code-security/how-tos/report-and-fix-vulnerabilities/report-privately).
 
 Include: affected version or commit, operating system, steps to reproduce, impact, and a proof of concept if you have one. Remove real credentials and personal data.
 
